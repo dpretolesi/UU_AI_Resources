@@ -6856,5 +6856,392 @@
     ],
     "year": 2026,
     "quality_score": 8.0
+  },
+  {
+    "id": "auto-9937c77ec986",
+    "title": "Citing AI Tools - Citing Sources - Databases & Subject Guides at University of Georgia",
+    "url": "https://guides.libs.uga.edu/CitingSources/AI",
+    "type": "paper",
+    "tags": [
+      "nlp",
+      "generative-ai",
+      "llm",
+      "tutorial",
+      "paper"
+    ],
+    "description": "Specific Styles\n\n APA Style: Creating a reference to ChatGPT or other AI models\n MLA Style: How do I cite generative AI?\n Chicago Style: Citing content from AI\n AMA Style: AMA does not recommend citing generative AI as an author as it does not \"qualify for authorship\" (doi:10.1001/jama.2023.1344). Instead, they advise authors to describe their use of large language models (LLMs) and chatbots in the text.\n\nBasic Citation Elements (Any Style)  \n   \n When citing AI-generated content, include:\n\n Tool name and version (e.g., ChatGPT 3.5)\n Company/Publisher (e.g., OpenAI)\n Prompt used\n Date of interaction\n Full or summarized response\n URL of the tool\n Your name (as the user interacting with the tool)\n\nDepending on the citation style and assignment guidelines, this information may go in: [...] Th",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-72790ebaf83b",
+    "title": "AI & Science: What Is the Future of Discovery? | American Academy of Arts and Sciences",
+    "url": "https://www.amacad.org/daedalus/ai-science-what-is-the-future-of-discovery",
+    "type": "tool",
+    "tags": [
+      "research",
+      "tool"
+    ],
+    "description": "Throughout history, scientific progress has been defined by the tools we build to extend our perception. Today, artificial intelligence stands as our newest instrument, not merely as a computational engine but as a revolutionary lens for deciphering the nature of reality. Drawing on my research journey at Google DeepMind, this essay explores how scientists are deploying AI to overcome the hardest “root node” bottlenecks in science. By applying machine intuition, we are uncovering breakthroughs across biology, materials science, and mathematics, from solving the grand challenge of protein folding with AlphaFold to charting new universes of stable materials with GNoME. The essay concludes by reflecting on the transition toward open-ended, agentic AI systems that actively generate novel [...]",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-3fee8ba3bf16",
+    "title": "AI Tools for Research - Artificial Intelligence (Generative) Resources - Guides at Georgetown University",
+    "url": "https://guides.library.georgetown.edu/ai/tools",
+    "type": "paper",
+    "tags": [
+      "nlp",
+      "generative-ai",
+      "llm",
+      "research",
+      "tutorial",
+      "paper"
+    ],
+    "description": "| Semantic Scholar | Semantic Scholar (which supplies underlying data for many of the other tools on this list) provides brief summaries ('TLDR's) of the main objectives and results of papers. | Semantic Scholar database | Semantic Scholar is currently free. | Semantic Scholar FAQs |\n| Undermind | An AI research assistant that works with you to refine your research question and find relevant papers. | Semantic Scholar database | Free with paid subscriptions available. | Undermind FAQs (scroll down for FAQs) |\n| AI-Powered Large Language Models (LLMs) |\n| NAME | WHAT IT DOES | UNDERLYING DATA | IS IT FREE? | MORE INFORMATION | [...] | Claude | An AI-powered chatbot trained by Anthropic using Constitutional AI to be safe, accurate, and secure. It can be used in developmental stages of resear",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.5
+  },
+  {
+    "id": "auto-17c8c86dd5ec",
+    "title": "Maqueen Plus Advanced Tutorial- DFRobot Education- online resources for STEM and maker education",
+    "url": "https://learn.dfrobot.com/course-655.html",
+    "type": "course",
+    "tags": [
+      "tutorial",
+      "course"
+    ],
+    "description": "Designed for secondary school students with certain coding experience, this Maqueen Plus Advanced Tutorial contains 7 projects and 19 tasks. Clear and complete structures are arranged in every task such as, hardware function, material list, connection, knowledge field, project practice, etc.",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 7.5
+  },
+  {
+    "id": "auto-b328b2726101",
+    "title": "Open educational resources in higher education: A guide to online resources | Goldberg | College & Research Libraries News",
+    "url": "https://crln.acrl.org/index.php/crlnews/article/view/8776/9340",
+    "type": "course",
+    "tags": [
+      "generative-ai",
+      "research",
+      "tutorial",
+      "course"
+    ],
+    "description": "- National Repository of Online Courses (NROC). NROC offers a short list of advanced placement, college preparatory, and foundational college-level courses in math, science, and American history and government. A project of the Monterey Institute for Technology and Education, NROC offers full courses, lessons, and learning objects developed by membership institutions that follow lengthy pedagogical guidelines, and who are then able to share courses, use others’, and integrate content into their own course management systems. Access: [...] - Khan Academy. A widely popular example of open educational resources, the Khan Academy began in 2004 as a way for the founder, Salman Khan, to begin creating short tutorials to teach his cousin and others mathematics. The tutorials were eventually poste",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-382fd31fec99",
+    "title": "The Educator Sessions: The Advanced Guide",
+    "url": "https://www.youtube.com/watch?v=B2f4EOln1kE",
+    "type": "course",
+    "tags": [
+      "tutorial",
+      "course"
+    ],
+    "description": "hi and welcome to the next in the series of live webinars we explore how you can use minecraft in education my name is simon johnson i'm a former ict and computing teacher and i have several years experience working in education and i'm also a minecraft global mentor and i thought i'd take this time to explore with you some of the advanced features in minecraft and how you can use them to enhance your minecraft lessons so during this webinar you will learn how to use advanced features such as redstone and some commands explore how to create immersive experiences for your students using commands and discover how to use commands to speed up world building too so i thought i'd start off with redstone often get asked by teachers what is redstone what is the point of register my children are [.",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-6b7842ea5eb4",
+    "title": "Microsoft Education Solution Guide Advanced section delivery sequence - M365 Education | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/education/guide/0-start-advanced/start-advanced",
+    "type": "tutorial",
+    "tags": [
+      "tutorial"
+    ],
+    "description": "## Additional resources\n\n Last updated on  2026-09-02 [...] Skip to Ask Learn chat experience \n\nThis browser is no longer supported.\n\nUpgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support.\n\nDownload Microsoft Edge   More info about Internet Explorer and Microsoft Edge\n\nRead in English  \n\n---\n\nNote\n\nAccess to this page requires authorization. You can try signing in or changing directories.\n\nAccess to this page requires authorization. You can try changing directories.\n\n# Microsoft Education Solution Guide Advanced section delivery sequence\n\nThe sequence that you follow is Baseline -> Standard -> Advanced phases, depending on your tenant license configuration.\n\nEach phase includes the appropriate or required sections; Tenant Setup, Identit",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "authors": [
+      "jennplatt"
+    ],
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-c380eca67305",
+    "title": "Advanced Education",
+    "url": "https://ae.fl.kpi.ua",
+    "type": "paper",
+    "tags": [
+      "research",
+      "benchmark",
+      "paper"
+    ],
+    "description": "The journal welcomes original studies, systematic reviews, and well-grounded methodological papers addressing psychological, pedagogical, and methodological issues of higher education. Our core areas include: foreign and second language teaching methodology; English for Specific and Academic Purposes (ESP/EAP); translation and interpreter education; applied linguistics; language testing, evaluation and assessment; dual and multilingual education; information and communication technology (ICT) in teaching and learning; psychological aspects of learning and teaching; teacher training and education; English as a Medium of Instruction (EMI); Content and Language Integrated Learning (CLIL); STEAM education; and current and emerging trends in higher education and adult learning that respond to [",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-5d50a5eff37f",
+    "title": "National Research Center on Advanced Education | IES",
+    "url": "https://ies.ed.gov/use-work/awards/national-research-center-advanced-education",
+    "type": "course",
+    "tags": [
+      "llm",
+      "research",
+      "tutorial",
+      "course"
+    ],
+    "description": "The National Research Center on Advanced Education (NRCAE) conducts research on policies and instructional strategies that promote advanced learning in K-12 settings. The research projects will focus on topics identified as priorities by the partnering state education agencies (SEAs), including the efficacy of accelerated/advanced automatic enrollment policies and differentiated instruction, the relationship between teacher qualifications and student advanced achievement, and teachers’ differentiating up for gifted students in mixed-ability classrooms. NRCAE is also developing a series of toolkits to provide evidence-based guidance to improve gifted and other advanced programs in the areas of identification and differentiation as well as compiling a guide to available data that can inform ",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-ae6700b124d2",
+    "title": "A Tertiary Study on Open-Source Software Research",
+    "url": "https://ieeexplore.ieee.org/document/10787011",
+    "type": "tool",
+    "tags": [
+      "research",
+      "open-source",
+      "tool"
+    ],
+    "description": "by S Imtiaz · 2024 · Cited by 3 — Abstract: Open-source software (OSS) development has become prominent in the software industry over the last 20 years.",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.5
+  },
+  {
+    "id": "auto-78de06aaa325",
+    "title": "Research | Linux Foundation",
+    "url": "https://www.linuxfoundation.org/research",
+    "type": "tool",
+    "tags": [
+      "research",
+      "open-source",
+      "tool"
+    ],
+    "description": "# Latest Research from the Open Source Community\n\n AI Openness Update Report (OpenUK)\n Kubernetes and the UK Report (OpenUK)\n AI Action Summit (OpenUK)\n The Evolving State of Supply Chain Security (DarkReading / Synopsys, July 2024)\n State of Open: The UK in 2024 Phase 2: \"The Open Manifesto\" (OpenUK)\n Open Source Software: The $9 Trillion Resource Companies Take for Granted (Harvard Business School)\n State of Open: The UK in 2024 (OpenUK)\n 2024 State of Open Source Report (OpenLogic, Open Source Initiative, and Eclipse Foundation)\n 2024 Open Source Security and Risk Analysis Report (Synopsis)\n State of Open Source Security 2023 (Snyk)\n State of the Software Supply Chain (Sonatype)\n\n \n\n### Stay Connected with the Linux Foundation [...] ### The 2024 State of Open Source in Financial Service",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-047931a172b7",
+    "title": "[PDF] The Value of Open Source Software - Harvard Business School",
+    "url": "https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf",
+    "type": "paper",
+    "tags": [
+      "research",
+      "open-source",
+      "paper"
+    ],
+    "description": "Working Paper 24-038 The Value of Open Source Software Manuel Hoffmann Frank Nagle Yanuo Zhou The Value of Open Source Software Manuel Hoffmann Harvard Business School Frank Nagle Harvard Business School Yanuo Zhou University of Toronto Working Paper 24-038 Copyright © 2024 by Manuel Hoffmann, Frank Nagle, and Yanuo Zhou.\nWorking papers are in draft form. This working paper is distributed for purposes of comment and discussion only. It may not be reproduced without permission of the copyright holder. Copies of working papers are available from the author. [...] Funding for this research was provided in part by Harvard Business School. The Value of Open Source Software Manuel Hoffmanna Frank Nagleb Yanuo Zhouc This version: January 1, 2024 Abstract The value of a non-pecuniary (free) produc",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-b2817ce98e47",
+    "title": "Mapping the Open-Source AI Debate: Cybersecurity Implications and Policy Priorities - R Street Institute",
+    "url": "https://www.rstreet.org/research/mapping-the-open-source-ai-debate-cybersecurity-implications-and-policy-priorities",
+    "type": "framework",
+    "tags": [
+      "nlp",
+      "generative-ai",
+      "llm",
+      "research",
+      "open-source",
+      "framework"
+    ],
+    "description": "\\. Ibid.\n\n\\. Jinwei Hu et al., “Adaptive Guardrails For Large Language Models via Trust Modeling and In-Context Learning,” arXiv, Aug. 16, 2024. \n\n\\. Jack Cable, “With Open Source Artificial Intelligence, Don’t Forget the Lessons of Open Source Software,” Cybersecurity & Infrastructure Security Agency, July 29, 2024. \n\n\\. Xinwei Guo, “Copyleft for Alleviating AIGC Copyright Dilemma: What-if Analysis, Public Perception and Implications,” arXiv, Feb. 19, 2024.  Steffen Herbold et al., “Legal Aspects for Software Developers Interested in Generative AI Applications,” arXiv, April 25, 2024. \n\n\\. Megan Shahi et al., “Generative AI Should Be Developed and Deployed Responsibly at Every Level for Everyone,” Center for American Progress, Feb. 1, 2024. [...] \\. “Oscar, an open-source contributor agen",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-74a317325be5",
+    "title": "2024 State of Open Source Report",
+    "url": "https://www.openlogic.com/sites/default/files/pdfs/report-ol-state-of-oss-2024.pdf",
+    "type": "tool",
+    "tags": [
+      "open-source",
+      "tool"
+    ],
+    "description": "• Contributions to individual projects or maintainers is in fifth place after the major foundations and OSI. • For the “other” category, WordPress Foundation and The OpenBSD Project received write-in responses. Survey Data Set Thanks for reading the 2024 State of Open Source Report! The complete data set from the State of Open Source survey can be accessed via the button below. We have shared it under the Creative Commons Attribution 4.0 International License, which means you are free to use, share, and adapt the data for any purpose as long as you credit OpenLogic as the original source. [...] Additional Insights: • As in past years, the technology industry is leading in terms of open source sponsorships and project contributions. Banking, insurance, or financial services; education or re",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-b2fd05affb61",
+    "title": "Journal of Open Research Software",
+    "url": "https://openresearchsoftware.metajnl.com",
+    "type": "paper",
+    "tags": [
+      "research",
+      "open-source",
+      "paper"
+    ],
+    "description": "Banner image of gears and code brackets\n\nJournal title\n\n# Journal of Open Research Software\n\nStart SubmissionBecome a Reviewer\n\nUbiquity Press logo\n\n## About this journal\n\nThe Journal of Open Research Software (JORS) features peer reviewed Software Metapapers describing research software with high reuse potential. These articles describe research software that is either developed in the course of empirical research or is explicitly designed to enable reproducible research.\n\nJORS also publishes full-length research papers that cover different aspects of creating, maintaining and evaluating open source research software. The aim of the section is to promote the dissemination of best practice and experience related to the development and maintenance of reusable, sustainable research software.",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-aed2b8106a67",
+    "title": "Journal of Open Source Software",
+    "url": "https://joss.theoj.org/about",
+    "type": "paper",
+    "tags": [
+      "research",
+      "open-source",
+      "paper"
+    ],
+    "description": "## Scope and significance\n\nJOSS publishes articles about software that has demonstrated clear research impact. Your software should represent a meaningful contribution to the research community rather than being a one-off tool for a single analysis.\n\nWe evaluate submissions based on evidence of research impact, intellectual contribution, and good open-source practices. Some factors that reviewers and editors consider include: [...] You can read more about our motivations to build JOSS in our announcement blog post.\n\n🎉 Volunteer to review for JOSS ⟶\n\n# Scope & submission requirements\n\nNot all software is eligible to be published in JOSS.\n\n## What we mean by research software\n\nJOSS publishes articles about research software. This definition includes software that: solves complex modeling pro",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-2e27fcdf1f58",
+    "title": "Understanding open source software in 2024",
+    "url": "https://www.redhat.com/en/blog/understanding-open-source-software-2024",
+    "type": "course",
+    "tags": [
+      "research",
+      "open-source",
+      "course"
+    ],
+    "description": "What we today call open source was originally called “Free Software.” The word “free” wasn’t meant to refer to the price of the software, but to independence and liberty from corporate control. As the popularity of Free Software grew, so did the confusion over the word “free,” and it became clear that a different word was required.\n\n## Where did the term “open source” come from?\n\nOn February 5 1998, there was a meeting at VA Research of IT workers looking to promote free software as an approach to improving software security and reliability. In this meeting, Christine Peterson, with support from Todd Anderson, formally proposed to influential technologists the term “open source” for software that made its source code available for review, modification, and sharing. [...] ## What is the Ope",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-1c9050673d8d",
+    "title": "Open Source - Recent articles and discoveries | Springer Nature Link",
+    "url": "https://link.springer.com/subjects/open-source",
+    "type": "blog",
+    "tags": [
+      "open-source",
+      "blog"
+    ],
+    "description": "### A Large-Scale In Vivo Ultrasound Localization Microscopy Dataset of the Mouse Brain for Microvascular Imaging\n\nUltrasound Localization Microscopy (ULM) enables microscopic imaging of the cerebral microvasculature in vivo, but relies on a multi-stage processing pipeline in which acquisition settings and reconstruction processes strongly influence the final...",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-e453c1d5cd20",
+    "title": "Journal of Open Source Software",
+    "url": "https://joss.theoj.org",
+    "type": "paper",
+    "tags": [
+      "python",
+      "research",
+      "open-source",
+      "paper"
+    ],
+    "description": "R\n\npublished Published 3 days ago\n\n## fastDiversity: an R package for population genetic diversity analysis of multi-species SNP datasets\n\nR C++\n\npublished Published 3 days ago\n\n## EM27 Retrieval Pipeline: Automated EM27/SUN Data Processing\n\nPython Fortran\n\npublished Published 4 days ago\n\n## MF6RTM: a Python package for predictive reactive transport modeling via the MODFLOW 6 and PHREEQC APIs\n\nPython Faust MATLAB\n\npublished Published 7 days ago\n\n## PPanGGOLiN V2: technical enhancement and extended functionalities for prokaryotic pangenome analysis\n\nPython C Cython\n\nTable of Contents  \nPublic user content licensed CC BY 4.0 unless otherwise specified.  \nISSN 2475-9066 [...] Committed to publishing quality research software with zero article processing charges or subscription fees.\n\npublishe",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-6bc1d8f70bd7",
+    "title": "project-discovery · GitHub Topics · GitHub",
+    "url": "https://github.com/topics/project-discovery",
+    "type": "tool",
+    "tags": [
+      "open-source",
+      "rag",
+      "tool"
+    ],
+    "description": "A modern open-source project explorer built with Nuxt 3, leveraging GitHub's API to discover and analyze trending repositories. Features real-time sorting by stars, comprehensive metadata visualization, and direct GitHub integration.\n\n- Updated Feb 24, 2025\n- Vue",
+    "added_date": "2026-11-23",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.5
   }
 ]
