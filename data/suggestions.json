@@ -7243,5 +7243,374 @@
     "archived": false,
     "year": 2026,
     "quality_score": 9.5
+  },
+  {
+    "id": "auto-7951c5b8003d",
+    "title": "How scientists use Claude \\ Anthropic",
+    "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+    "type": "paper",
+    "tags": [
+      "research",
+      "paper"
+    ],
+    "description": "Recent examples show AI playing a growing role in scientific discovery. In structural biology, AlphaFold predicted the three-dimensional shapes of over 200 million proteins (Jumper et al. 2021; Varadi et al. 2024), and its creators shared the 2024 Nobel Prize in Chemistry. In materials science, GNoME predicted 380,000 stable new crystals (Merchant et al. 2023). In mathematics, researchers have used AI systems to help resolve decades-old Erdős problems, produce a potential proof for a Millennium Prize problem, and make progress on other major problems, from open conjectures to verifying landmark proofs (Anthropic 2026a, 2026b; OpenAI 2026a, 2026b; Tsoukalas et al. 2026). [...] What this could mean for the speed of scientific discovery. Using a simple model, we explore scenarios for how much",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 10.0
+  },
+  {
+    "id": "auto-161907ba3c8d",
+    "title": "Artificial Intelligence in Scientific Research: Lessons for SPIs",
+    "url": "https://sdgs.un.org/sites/default/files/2024-05/Nagar_Artificial%20Intelligence%20in%20Scientific%20Research_0.pdf",
+    "type": "tool",
+    "tags": [
+      "research",
+      "tool"
+    ],
+    "description": "lead to improved scientific findings, which, in turn, may lead to better evidence-based policymaking. Across a wide variety of fields, AI tools may have useful direct applications in research. In the life sciences, for example, AlphaFold enables researchers to effectively predict the structures of proteins (Perrakis & Sixma, 2021). Autoencoder AI models enable material scientists to identify potential compounds with desirable properties (Vasylenko et al., 2021). In environmental science, AI tools like Google DeepMind’s GraphCast display promise in predicting weather patterns, while other tools may one day better model the potential impacts of climate change (Schultz et al., 2021; Schneider et al., 2023; Lam et al., 2023). These examples are non-exhaustive but speak to the potentially [...]",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-bf09e7002f99",
+    "title": "How AI and Automation are Speeding Up Science and Discovery – Berkeley Lab News Center",
+    "url": "https://newscenter.lbl.gov/2025/09/04/how-berkeley-lab-is-using-ai-and-automation-to-speed-up-science-and-discovery",
+    "type": "tool",
+    "tags": [
+      "research",
+      "tool"
+    ],
+    "description": "At the heart of materials science is a time-consuming process: formulating, synthesizing, and testing thousands of potential compounds. AI is helping Berkeley Lab speed that up—dramatically.\n\nA-Lab  \n At Berkeley Lab’s automated materials facility, A-Lab, AI algorithms propose new compounds, and robots prepare and test them. This tight loop between machine intelligence and automation drastically shortens the time it takes to validate materials for use in technologies like batteries and electronics.\n\nAutobot  \n Exploratory tools like Autobot, a robotic system at the Molecular Foundry, are being used to investigate new materials for applications ranging from energy to quantum computing, making lab work faster and more flexible. [...] This integrated approach is not just advancing research at",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-71f437dcd586",
+    "title": "Artificial intelligence in scientific research: a practical guide to tools and ethical considerations | The Egyptian Journal of Bronchology | Springer Nature Link",
+    "url": "https://link.springer.com/article/10.1186/s43168-026-00676-3",
+    "type": "paper",
+    "tags": [
+      "nlp",
+      "generative-ai",
+      "llm",
+      "research",
+      "tutorial",
+      "paper"
+    ],
+    "description": "Artificial intelligence (AI), including generative AI and large language models (LLMs), is rapidly transforming scientific research. It is increasingly being integrated into multiple stages of the research process. The public release of ChatGPT in November 2022 contributed to increased adoption of these technologies, creating new opportunities for literature discovery, data analysis, and research workflow support. However, many researchers remain uncertain about which AI tools to use and how to use them ethically at each stage of the research process.This editorial review provides a practical, stepwise framework for integrating AI across the research lifecycle, from idea generation and literature searching through data analysis and scientific writing to publication, aligned with the tradit",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-bc1fba1bb0f8",
+    "title": "AI and the Future of Scientific Discovery",
+    "url": "https://futuretech.mit.edu/news/ai-and-the-future-of-scientific-discovery",
+    "type": "tool",
+    "tags": [
+      "nlp",
+      "llm",
+      "research",
+      "tool"
+    ],
+    "description": "‍\n\n## AI as a Force Multiplier for Scientific Research\n\nOne of the most prominent themes of the workshop was how AI is reshaping the pace and scale of scientific discovery. Across fields such as materials science, drug discovery, and robotics, AI-driven tools are not just optimizing existing research workflows but also enabling entirely new forms of inquiry. Foundation models for science - similar to large language models but trained on domain-specific data - are now helping researchers generate hypotheses, design experiments, and even automate aspects of laboratory work.\n\n‍\n\nFigure 1: What is NAIRR?, from Varun Chandola, “Strengthening and democratizing the U.S. Artificial Intelligence Innovation Ecosystem through the National AI Research Resource Pilot” [...] ‍\n\n## Beyond Prediction: AI ",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 10.0
+  },
+  {
+    "id": "auto-37670b83c1f2",
+    "title": "Frontiers | Core publications in drug discovery and natural product research",
+    "url": "https://www.frontiersin.org/journals/natural-products/articles/10.3389/fntpr.2024.1493720/full",
+    "type": "paper",
+    "tags": [
+      "generative-ai",
+      "research",
+      "paper"
+    ],
+    "description": "## Summary\n\nKeywords\n\nnatural products, drug discovery, medicinal plants, marine organisms, fungi, microorganisms\n\nCitation\n\nJalil B, Rollinger JM, Atanasov AG, Singla RK, Kinghorn AD and Heinrich M (2024) Core publications in drug discovery and natural product research. Front. Nat. Produc. 3:1493720. doi: 10.3389/fntpr.2024.1493720\n\nReceived\n\n09 September 2024\n\nAccepted\n\n15 October 2024\n\nPublished\n\n11 November 2024\n\nVolume\n\n3 - 2024\n\nEdited by\n\nMohamed L. Ashour, Ain Shams University, Egypt\n\nReviewed by\n\nLars Bohlin, Uppsala University, Sweden\n\nJuan J. Araya, University of Costa Rica, Costa Rica\n\nUpdates\n\nCopyright\n\n© 2024 Jalil, Rollinger, Atanasov, Singla, Kinghorn and Heinrich. [...] J. Nat. Prod.45, 1–14. 10.1021/np50019a001\n- 45\n  \n  TanL.HirteS.PalmacciV.StorkC.KirchmairJ. (2024). T",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 7.5
+  },
+  {
+    "id": "auto-67c2ad19b7fa",
+    "title": "Articles in 2024\n | Nature Reviews Drug Discovery",
+    "url": "https://www.nature.com/nrd/articles?year=2024",
+    "type": "tool",
+    "tags": [
+      "rag",
+      "tool"
+    ],
+    "description": "Can non-canonical amino acids open up non-canonical drug discovery opportunities? Jason Chin, head of Cambridge’s Centre for Chemical & Synthetic Biology and CSO of Constructive Bio, discusses the role for unnatural amino acids in biologic therapies. Asher Mullard An Audience With09 Dec 2024\n\nAntiviral target compound profile for pandemic preparedness James F. DemarestRuxandra Draghia-AkliMarnix van Loock Correspondence02 Dec 2024 [...] Open Targets: 10 years of partnership in target discovery The Open Targets consortium was founded in 2014 to translate insights from genetics and functional genomics into identifying and prioritizing therapeutic targets. We highlight key achievements and insights stemming from this partnership of academic and industry scientists. David G. HulcoopGosia Trynk",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.5
+  },
+  {
+    "id": "auto-5d2e714f2089",
+    "title": "SLAS DISCOVERY | SCIENTIFIC JOURNALS",
+    "url": "https://www.slas.org/publications/slas-discovery",
+    "type": "paper",
+    "tags": [
+      "paper"
+    ],
+    "description": "Read More00018-2/fulltext)\n\nSLAS Discovery\n\n### Enhancing scaffold-free spheroid models: 3D cell bioprinting method for metastatic HSC3–Oral squamous carcinoma cell line00020-0/fulltext)\n\nApril 2024\n\nBy Taís Bacelar Sacramento de Araújo, Raphael Luís Rocha Nogueira, Leonardo de Oliveira Siquara da Rocha, Iasmin Nogueira Bastos, Rosane Borges Dias, Bruno Solano De Freitas Souza, Daniel William Lambert, Ricardo D. Coletta, Viviane Aline Oliveira Silva, Clarissa A. Gurgel Rocha\n\nRead More00020-0/fulltext)\n\nSLAS Discovery\n\n### Outline and background for the EU-OS solubility prediction challenge00017-0/fulltext)\n\nMarch 2024\n\nBy Wenyu Wang, Jing Tang, Andrea Zaliani\n\nRead More00017-0/fulltext)\n\n## Most Read Articles\n\nSLAS Discovery\n\n### Covalent Hits and Where to Find Them00004-2/fulltext) [...]",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
+  },
+  {
+    "id": "auto-c0f7cbccd3b2",
+    "title": "AI-Driven Drug Discovery: A Comprehensive Review - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177741",
+    "type": "paper",
+    "tags": [
+      "deep-learning",
+      "research",
+      "neural-networks",
+      "paper"
+    ],
+    "description": "50. Pathak L. Desai K. Kela C. Patel T. Molecular Classification with Graph Convolutional Networks: Exploring the MUTAG Dataset for Mutagenicity Prediction International Journal of Innovative Science and Research Technology (IJISRT) 2024 2545 2550 doi:10.38124//ijisrt/IJISRT24AUG1084\n51. Yao R. Shen Z. Xu X. Ling G. Xiang R. Song T. Zhai F. Zhai Y. Knowledge mapping of graph neural networks for drug discovery: a bibliometric and visualized analysis Frontiers in Pharmacology 2024 15 1393415 doi:10.3389/fphar.2024.1393415 PMID:38799167 PMCID:PMC11116974\n52. Zhao T. Hu Y. Valsdottir L. R. Zang T. Peng J. Identifying drug-target interactions based on graph convolutional network and deep neural network Briefings in bioinformatics 2021 22 2 2141 2150 doi:10.1093/bib/bbaa044 PMID:32367110 [...] T",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-3d870fcb853b",
+    "title": "Alex Zhavoronkov: End-to-End Drug Discovery and Development Using Generative AI and Robotics",
+    "url": "https://www.youtube.com/watch?v=BQ5uM3KlkVQ",
+    "type": "paper",
+    "tags": [
+      "generative-ai",
+      "llm",
+      "research",
+      "paper"
+    ],
+    "description": "how many countries ever discovered a novel drug, novel target, novel molecule? There are actually not that many. And before targeted therapeutics which is actually pretty scary as well, so we need to get more layers to the molecular casino. That's why we also released the software. And we wanted to try and go after this goal ourselves from the very beginning without repurposing with novel target, novel molecule. We actually thought that we would fail that's why we started recording a video documentary around this target and around this program, but we succeeded which was very unexpected. This program is described in this paper that was published in Nature [Biotechnology], 8th of March, 2024. A pretty popular paper. In this paper, we described how we identified the target, the hallmarks of ",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-0f3790a8023b",
+    "title": "Academic drug discovery: Challenges and opportunities",
+    "url": "https://research.birmingham.ac.uk/en/publications/academic-drug-discovery-challenges-and-opportunities",
+    "type": "tool",
+    "tags": [
+      "tool"
+    ],
+    "description": "by AJ Murray · 2024 · Cited by 12 — Here we describe our approach to drug discovery, which makes more efficient use of the capabilities and resources of the different stakeholders.",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 6.6
+  },
+  {
+    "id": "auto-c04e8e371514",
+    "title": "The State of U.S. Science and Engineering 2026 | NCSES | NSF",
+    "url": "https://ncses.nsf.gov/pubs/nsbsep20261/discovery-r-d-activity-and-research-publications-2",
+    "type": "tool",
+    "tags": [
+      "research",
+      "tool"
+    ],
+    "description": "Worldwide S&E publication output totaled 3.5 million articles in 2024, with three countries together accounting for half of the global total: China (31%), the United States (12%), and India (7%).​For details on methodology, see the Indicators 2026 report “Discovery: R&D Activity and Research Publications” section “Technical Appendix.” China was the second-largest producer of S&E publications in 2014 behind the United States, then expanded rapidly to become the largest producer, with over 1 million articles in 2024 (Figure 29). Authors from two countries, China and India, were responsible for most of the growth in annual publications since 2014. In contrast, publication output in many advanced economies since 2014 either increased by a small amount, as it did in Germany and United Kingdom,",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-f1cb67f19f2f",
+    "title": "A Framework for Measuring Relevancy in Discovery Environments: Increasing Scalability and Reproducibility\n\t\t\t\t\t\t\t| Information Technology and Libraries",
+    "url": "https://ital.corejournals.org/index.php/ital/article/view/16915",
+    "type": "paper",
+    "tags": [
+      "paper"
+    ],
+    "description": "ACM\n ACS\n APA\n ABNT\n Chicago\n Harvard\n IEEE\n MLA\n Turabian\n Vancouver\n\nDownload Citation\n\n Endnote/Zotero/Mendeley (RIS)\n BibTeX\n\n## Issue\n\nVol. 43 No. 2 (2024)\n\n## Section\n\n## License\n\nCopyright (c) 2024 Blake Galbreath, Alex Merrill, Corey M. Johnson\n\nCreative Commons License\n\nThis work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\nAuthors that submit to Information Technology and Libraries agree to the Copyright Notice.\n\n## Developed By\n\nOpen Journal Systems\n\n## Information\n\n For Readers\n For Authors\n For Librarians\n\nMore information about the publishing system, Platform and Workflow by OJS/PKP. [...] “The UCORE Curriculum,” Washington State University Common Requirements, 2018, .\n\n“Washington State University Learning Goals,” Washington Stat",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-a7074b5a75a5",
+    "title": "Cancer in 2024 | Cancer Discovery - AACR Journals",
+    "url": "https://aacrjournals.org/cancerdiscovery/article/14/12/2324/750132/Cancer-in-2024",
+    "type": "paper",
+    "tags": [
+      "research",
+      "paper"
+    ],
+    "description": "Excerpts from the 14th edition of the annual American Association for Cancer Research Cancer Progress Report. Open the PDF for Cancer in 2024.",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 7.5
+  },
+  {
+    "id": "auto-71010a35293e",
+    "title": "Discovery (journal)",
+    "url": "https://discoveryjournals.org/discovery/index.htm",
+    "type": "paper",
+    "tags": [
+      "tutorial",
+      "paper"
+    ],
+    "description": "The Editor-in-Chief  \n Discovery  \n E-mail: discovery@discoveryjournals.org\n\n# Access the Recent Issues\n\n# 2024\n\n##### Vol 60 (336)\n\n\n\n# 2024\n\n##### Vol 60 (335)\n\n\n\n# 2024\n\n##### Vol 60 (334)\n\n\n\n# Publication Ethics Statement [...] # V 62, ISSUE 341, 2026\n\n\n\n# Explore\n\n## Mission Ethics Policy For Authors Volumes & Issues\n\n  \n\n# Discovery Browser\n\n## 2024 (Vol 60, Issue 336) 2024 (Vol 60, Issue 335) 2024 (Vol 60, Issue 334) 2023 (Vol 59, Issue 333) 2023 (Vol 59, Issue 332) 2023 (Vol 59, Issue 331) 2023 (Vol 59, Issue 330) 2023 (Vol 59, Issue 329) 2023 (Vol 59, Issue 328) 2023 (Vol 59, Issue 327) 2023 (Vol 59, Issue 326) 2023 (Vol 59, Issue 325) 2022 (Vol 58, Issue 324) 2022 (Vol 58, Issue 323) 2022 (Vol 58, Issue 322) 2022 (Vol 58, Issue 321)\n\n  \n\n# Authors' Quick Guide\n\n## Article Submiss",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-88d2d5c0a759",
+    "title": "Top 12 Education Research Papers Of AY2024-25",
+    "url": "https://www.youtube.com/watch?v=oa_vniz4Hzw",
+    "type": "paper",
+    "tags": [
+      "research",
+      "paper"
+    ],
+    "description": "3&4. WE’RE NOT GOOD AT PREDICTING STUDENT MOTIVATION/WELLBEING\nStudy exploring teacher judgments of student motivation → finds that teachers often over-rely on cues like gender and academic performance when memory-based judgments are required, suggesting a need for formative assessment methods to enhance sensitivity to more relevant motivational cues​.\n\nPaper on how well teachers judge student wellbeing → finds we’re often inaccurate, but can do better when we’re close to students and see clear signs.\n\n5&6. WE HAVE TO BE CAREFUL WITH TRYING TO INFLUENCE WELLBEING\nReview of school-based mental health initiatives → argues they offer limited benefits, face implementation challenges, and may unintentionally cause harm through poor targeting and over-diagnosis. [...] 10&11. OPEN DOOR CULTURE CA",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-613cce42e8be",
+    "title": "Top 35 Educational Research papers published in 2024",
+    "url": "https://scispace.com/journals/educational-research-2m9kkboe/2024",
+    "type": "paper",
+    "tags": [
+      "research",
+      "paper"
+    ],
+    "description": "&lt;h1&gt;JavaScript is disabled&lt;/h1&gt; In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.5
+  },
+  {
+    "id": "auto-ba17004e7bda",
+    "title": "International Journal of Educational Research | Vol 130, 2025",
+    "url": "https://www.sciencedirect.com/journal/international-journal-of-educational-research/vol/130/suppl/C",
+    "type": "paper",
+    "tags": [
+      "research",
+      "paper"
+    ],
+    "description": "Read the latest articles of International Journal of Educational Research. Civic education, school climate, and gender. Educational Research volume 128 (2024)",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-64cb31429e67",
+    "title": "European Journal of Educational Research",
+    "url": "https://www.eu-jer.com",
+    "type": "paper",
+    "tags": [
+      "research",
+      "rag",
+      "paper"
+    ],
+    "description": "##### The Effects of Anxiety, Shyness and Language Learning Strategies on Speaking Skills and Academic Achievement\n\n Adnan Oflaz\\ - TURKEY\n\n##### The Open-Ended Approach Framework\n\n Lloyd Munroe\\ - JAPAN\n\n##### Integrating Concepts and Expressions of Inclusion in the K – Curriculum: The Case of the Philippines\n\n Princess Zarla J. Raguindin\\ - CHINA\n\n##### Bring Character Education into Classroom\n\n Alex Agboola - USA, Kaun Chen Tsai\\ - USA\n\n##### Smartphone Addiction, Fear of Missing Out, and Perceived Competence as Predictors of Social Media Addiction of Adolescents\n\n Aygul Tunc-Aksan - TURKEY, Sinem Evin Akbay\\ - TURKEY\n\n##### The Pattern of Hybrid Learning to Maintain Learning Effectiveness at the Higher Education Level Post-COVID-19 Pandemic [...] ##### Teacher Cognitive Transformation ",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 9.0
+  },
+  {
+    "id": "auto-836d2f678c16",
+    "title": "Artificial Intelligence and the Future of Teaching and ...",
+    "url": "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf",
+    "type": "course",
+    "tags": [
+      "research",
+      "course"
+    ],
+    "description": "40 Key Opportunities for AI in Formative Assessment ......................................................................................................... 41 Key Recommendation: Harness Assessment Expertise to Reduce Bias ...................................................... 42 Related Questions.........................................................................................................................................................................................43 Research and Development ....................................................................................... 44 Insight: Research Can Strengthen the Role of Context in AI ....................................................................................44 Attention to the Long Tail of Learner Variability ",
+    "added_date": "2026-11-30",
+    "added_by": "agent",
+    "language": "en",
+    "access": "unknown",
+    "archived": false,
+    "year": 2026,
+    "quality_score": 8.0
   }
 ]
